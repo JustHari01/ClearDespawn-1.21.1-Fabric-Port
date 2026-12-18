@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "cleardespawn",
+  "version": "${version}",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.strikerrocker.cleardespawn.ClearDespawn"
+    ],
+    "modmenu": [
+      "io.github.strikerrocker.cleardespawn.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "fabric": "*",
+    "java": ">=21",
+    "cloth-config2": ">=15",
+    "minecraft": "1.21.1"
+  },
+  "recommends": {
+    "modmenu": "*"
+  },
+  "name": "ClearDespawn (UNOFFICIAL)",
+  "description": "Makes disappearing items flash to warn players to pick them up.",
+  "icon": "icon.png",
+  "authors": [
+    "StrikerRocker"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/ClearDespawn-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/ClearDespawn-1.21.1-Fabric-Port/issues"
+  },
+  "license": "MIT"
+}
