@@ -1,7 +1,7 @@
 plugins {
     id 'fabric-loom' version '1.10.5'
 }
-version = '1.1.15+1.21.1.unofficial.1'
+version = '1.1.15+1.21.1.unofficial.2'
 group = 'io.github.strikerrocker'
 base { archivesName = 'cleardespawn-fabric-unofficial' }
 repositories {
@@ -26,4 +26,11 @@ processResources {
 }
 java { toolchain.languageVersion = JavaLanguageVersion.of(21); withSourcesJar() }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
+sourceSets.test.java.srcDirs = ['common/src/test/java']
+tasks.register('verifyFlashTiming', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'io.github.strikerrocker.cleardespawn.FlashTimingTest'
+}
+check.dependsOn verifyFlashTiming
 jar { from('LICENSE') { rename { 'LICENSE-ClearDespawn' } } }

@@ -15,15 +15,9 @@ public class RenderItemEntityExtended extends ItemEntityRenderer {
     @Override
     public void render(ItemEntity entity, float entityYaw, float partialTicks, PoseStack matrixStack, MultiBufferSource buffer, int packedLight) {
         int remainingTime = Services.CONFIG_HELPER.getItemDespawnTime(entity) - entity.getAge();
-        if (remainingTime <= 20 * Services.CONFIG_HELPER.getFlashStartTime()) {
-            if (Services.CONFIG_HELPER.isUrgentFlashEnabled()) {
-                int flashFactor = Math.max(2, remainingTime / 20);
-                if (remainingTime % flashFactor < 0.5f * flashFactor) {
-                    return;
-                }
-            } else if (remainingTime % 20 < 10) {
-                return;
-            }
+        if (FlashTiming.isHidden(remainingTime, Services.CONFIG_HELPER.getFlashStartTime(),
+                Services.CONFIG_HELPER.isUrgentFlashEnabled())) {
+            return;
         }
         super.render(entity, entityYaw, partialTicks, matrixStack, buffer, packedLight);
     }

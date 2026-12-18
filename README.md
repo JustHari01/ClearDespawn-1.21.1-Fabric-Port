@@ -19,7 +19,7 @@ This community port is independent of the upstream authors.
 
 ## Verification
 
-The Fabric Loom build succeeds. Client rendering and in-game flashing have
+The Fabric Loom build and flash timing comparison test succeed. Client rendering and in-game flashing have
 not yet been verified in a running Minecraft client.
 
 AI tools assisted with compatibility work and preparation of documentation.
