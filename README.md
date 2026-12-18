@@ -17,6 +17,13 @@ Upstream source is [ClearDespawn](https://github.com/StrikerRockers-Mods/ClearDe
 The original MIT license and copyright notices are retained in LICENSE.
 This community port is independent of the upstream authors.
 
+## Existing alternatives
+
+[ClearDespawn Reworked](https://modrinth.com/mod/clear-despawn-reworked)
+already supports Fabric 1.21.1. [ClearDespawn Reborn](https://www.curseforge.com/minecraft/mc-mods/cleardespawn-reborn)
+also lists 1.21.1 releases. This compatibility experiment remains available
+as source for reference and has not been submitted to either mod platform.
+
 ## Verification
 
 The Fabric Loom build and flash timing comparison test succeed. Client rendering and in-game flashing have
